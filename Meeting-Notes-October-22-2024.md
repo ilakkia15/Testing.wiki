@@ -15,11 +15,11 @@
 3. Introduction 3
 
 
-1. **Introduction**:
+**Introduction**
 * Hello.
 * Hi - hey.
 
-2. **Next**:
+**Next**
 * Hello.
 * Hi - hey.
 
