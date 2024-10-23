@@ -14,6 +14,11 @@ Agenda:
 2. Introduction 2
 3. Introduction 3
 
-1) Introduction:
+Agenda:
+1. Introduction 1
+2. Introduction 2
+3. Introduction 3
+
+Introduction:
 * Hello.
 * Hi - hey.
