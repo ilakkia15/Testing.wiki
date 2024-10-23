@@ -15,7 +15,7 @@ Agenda:
 3. Introduction 3
 
 Introduction:
-* Hello.
-*    Hi - hey.
+1. * Hello.
+1. * Hi - hey.
 
 
