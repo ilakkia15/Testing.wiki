@@ -14,11 +14,10 @@ Agenda:
 2. Introduction 2
 3. Introduction 3
 
-Agenda:
-1. Introduction 1
-2. Introduction 2
-3. Introduction 3
-
 Introduction:
 * Hello.
 * Hi - hey.
+
+Introduction
+a.	Student introduction.
+b.	Interested project topic - AI chatbots and their role in university academics.
