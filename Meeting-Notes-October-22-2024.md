@@ -5,7 +5,9 @@ Time: 00:00 AM – 00:00 PM
 Location: Building
 
 Attendees:
+
 •	Student: ABC
+
 •	Supervisor: DEF
 
 Agenda:
