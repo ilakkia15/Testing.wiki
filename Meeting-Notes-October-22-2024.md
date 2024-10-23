@@ -1,4 +1,5 @@
 Date: 22.10.2024
+
 Time: 00:00 AM – 00:00 PM
 
 Location: Building
@@ -15,4 +16,6 @@ Agenda:
 
 Introduction:
 * Hello.
-* Hi - hey.
+* * Hi - hey.
+
+
