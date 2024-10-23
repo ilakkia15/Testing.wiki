@@ -6,9 +6,8 @@ Location: Building
 
 Attendees:
 
-•	Student: ABC
-
-•	Supervisor: DEF
+* Student: ABC
+* Supervisor: DEF
 
 Agenda:
 1. Introduction 1
