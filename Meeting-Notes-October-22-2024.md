@@ -16,6 +16,6 @@ Agenda:
 
 Introduction:
 * Hello.
-** Hi - hey.
+- Hi - hey.
 
 
