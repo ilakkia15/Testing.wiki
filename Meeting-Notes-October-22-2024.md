@@ -1,25 +1,25 @@
-Date: 22.10.2024
+**Date**: 22.10.2024
 
-Time: 00:00 AM – 00:00 PM
+**Time**: 00:00 AM – 00:00 PM
 
-Location: Building
+**Location**: Building
 
-Attendees:
+**Attendees**:
 
 * Student: ABC
 * Supervisor: DEF
 
-Agenda:
+**Agenda**:
 1. Introduction 1
 2. Introduction 2
 3. Introduction 3
 
 
-1. Introduction:
+1. **Introduction**:
 * Hello.
 * Hi - hey.
 
-Next:
+2. **Next**:
 * Hello.
 * Hi - hey.
 
