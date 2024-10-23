@@ -11,10 +11,10 @@ Attendees:
 •	Supervisor: DEF
 
 Agenda:
-1.	Introduction 1
-2.	Introduction 2
-3.	Introduction 3
+1. Introduction 1
+1. Introduction 2
+1. Introduction 3
 
-1. Introduction
+1. Introduction:
 1. * a.	Hello.
 1. * b.	Hi - hey.
